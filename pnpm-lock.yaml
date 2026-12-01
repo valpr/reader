@@ -66,8 +66,8 @@ importers:
         specifier: 5.57.0
         version: 5.57.0(@typescript-eslint/types@8.71.1)
       svelte-eslint-parser:
-        specifier: 1.8.1
-        version: 1.8.1(svelte@5.57.0(@typescript-eslint/types@8.71.1))
+        specifier: 1.13.0
+        version: 1.13.0(svelte@5.57.0(@typescript-eslint/types@8.71.1))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -3060,15 +3060,6 @@ packages:
       svelte:
         optional: true
 
-  svelte-eslint-parser@1.8.1:
-    resolution: {integrity: sha512-5zgKBqAf6V8Jyrmr1jViksyG4NKT8NheYwkdxRaMRDAqpGWi9wR8ktcGrAZbfMn/PHUp1BWzAp0cYQECkWuAMA==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0, pnpm: 10.34.5}
-    peerDependencies:
-      svelte: ^3.37.0 || ^4.0.0 || ^5.0.0
-    peerDependenciesMeta:
-      svelte:
-        optional: true
-
   svelte-fa@4.0.4:
     resolution: {integrity: sha512-85BomCGkTrH8kPDGvb8JrVwq9CqR9foprbKjxemP4Dtg3zPR7OXj5hD0xVYK0C+UCzFI1zooLoK/ndIX6aYXAw==}
     peerDependencies:
@@ -6014,18 +6005,6 @@ snapshots:
       - picomatch
 
   svelte-eslint-parser@1.13.0(svelte@5.57.0(@typescript-eslint/types@8.71.1)):
-    dependencies:
-      eslint-scope: 8.4.0
-      eslint-visitor-keys: 4.2.1
-      espree: 10.4.0
-      postcss: 8.5.33
-      postcss-scss: 4.0.9(postcss@8.5.33)
-      postcss-selector-parser: 7.1.0
-      semver: 7.7.4
-    optionalDependencies:
-      svelte: 5.57.0(@typescript-eslint/types@8.71.1)
-
-  svelte-eslint-parser@1.8.1(svelte@5.57.0(@typescript-eslint/types@8.71.1)):
     dependencies:
       eslint-scope: 8.4.0
       eslint-visitor-keys: 4.2.1
