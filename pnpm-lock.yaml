@@ -102,8 +102,8 @@ importers:
         specifier: 2.4.26
         version: 2.4.26
       balanced-match:
-        specifier: 4.0.4
-        version: 4.0.4
+        specifier: 5.0.0
+        version: 5.0.0
       fake-indexeddb:
         specifier: 6.2.9
         version: 6.2.9
@@ -1724,6 +1724,10 @@ packages:
   balanced-match@4.0.4:
     resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
     engines: {node: 18 || 20 || >=22}
+
+  balanced-match@5.0.0:
+    resolution: {integrity: sha512-6Gu87QhScJ8cFLMS0Vm8GMeQpG1oOBkh6xlJ2wxUP1FQD1mjV9YLWQFEYy6F3aQwiJQNE/en7KGVea6f8hTMGA==}
+    engines: {node: 20 || >=22}
 
   baseline-browser-mapping@2.11.39:
     resolution: {integrity: sha512-Q9buOYhr2ggrEZpImICecZTJHCCd8yXkRUokFlUEQ8uiD6oP82F4W4jWnhOHZYV+wlvrC51V7Wy0ULyWjil5Wg==}
@@ -4666,6 +4670,8 @@ snapshots:
   balanced-match@1.0.2: {}
 
   balanced-match@4.0.4: {}
+
+  balanced-match@5.0.0: {}
 
   baseline-browser-mapping@2.11.39: {}
 
