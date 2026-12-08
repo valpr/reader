@@ -157,8 +157,8 @@ importers:
         specifier: 4.3.5
         version: 4.3.5
       '@types/balanced-match':
-        specifier: 3.0.2
-        version: 3.0.2
+        specifier: 4.0.4
+        version: 4.0.4
       '@types/path-browserify':
         specifier: 1.0.3
         version: 1.0.3
@@ -1283,8 +1283,9 @@ packages:
   '@tailwindcss/postcss@4.3.5':
     resolution: {integrity: sha512-FAV37Tlx9wBiT/hkfgVD0Q6CWsP2oUX3lf28nrfjW8+ksILjnpuFulUqWDfNR4/ZiEHHDRBX8DUTzD1Rys687A==}
 
-  '@types/balanced-match@3.0.2':
-    resolution: {integrity: sha512-It1j6doJHkoGoxfOj3c7sHVHQXYMHo3c0kpcnPhEO4KfitNE5SqiSGKV0Hx5/cwyYKJfEhin0tZYBmqpjEcavw==}
+  '@types/balanced-match@4.0.4':
+    resolution: {integrity: sha512-WtX4i565I41C2Is2AwARn7oVIOSpJidHcMxgoqX02Ysj6N9+oLQqpfYs79GP0zmVpU5pUH620GoE0TFRUZU9ZA==}
+    deprecated: This is a stub types definition. balanced-match provides its own type definitions, so you do not need this installed.
 
   '@types/cookie@0.6.0':
     resolution: {integrity: sha512-4Kh9a6B2bQciAhf7FSuMRRkUWecJgJu9nPnx3yzpsfXX/c50REIqpHY4C82bXP90qrLtXtkDxTZosYO3UpOwlA==}
@@ -4233,7 +4234,9 @@ snapshots:
       postcss: 8.5.34
       tailwindcss: 4.3.5
 
-  '@types/balanced-match@3.0.2': {}
+  '@types/balanced-match@4.0.4':
+    dependencies:
+      balanced-match: 5.0.0
 
   '@types/cookie@0.6.0': {}
 
