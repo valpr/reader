@@ -79,7 +79,7 @@ importers:
     devDependencies:
       vitepress:
         specifier: 1.6.4
-        version: 1.6.4(@algolia/client-search@5.59.0)(@types/node@26.6.11)(lightningcss@1.33.0)(postcss@8.5.34)(sass@1.108.2)(search-insights@2.17.3)(typescript@6.0.3)
+        version: 1.6.4(@algolia/client-search@5.59.0)(@types/node@26.6.11)(lightningcss@1.33.0)(postcss@8.5.35)(sass@1.108.2)(search-insights@2.17.3)(typescript@6.0.3)
 
   apps/web:
     dependencies:
@@ -173,10 +173,10 @@ importers:
         version: 2023.10.7
       autoprefixer:
         specifier: 10.7.1
-        version: 10.7.1(postcss@8.5.34)
+        version: 10.7.1(postcss@8.5.35)
       postcss:
-        specifier: 8.5.34
-        version: 8.5.34
+        specifier: 8.5.35
+        version: 8.5.35
       sass:
         specifier: 1.108.2
         version: 1.108.2
@@ -188,7 +188,7 @@ importers:
         version: 4.7.9(picomatch@4.0.7)(svelte@5.57.0(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
       svelte-preprocess:
         specifier: 6.0.6
-        version: 6.0.6(postcss-load-config@3.1.4(postcss@8.5.34))(postcss@8.5.34)(sass@1.108.2)(svelte@5.57.0(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
+        version: 6.0.6(postcss-load-config@3.1.4(postcss@8.5.35))(postcss@8.5.35)(sass@1.108.2)(svelte@5.57.0(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -2683,8 +2683,8 @@ packages:
   postcss-value-parser@4.2.0:
     resolution: {integrity: sha512-1NNCs6uurfkVbeXG4S8JFT9t19m45ICnif8zWLd5oPSZ50QnwMfK+H3jv408d4jw/7Bttv5axS5IiHoLaVNHeQ==}
 
-  postcss@8.5.34:
-    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
+  postcss@8.5.35:
+    resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
 
   preact@10.29.8:
@@ -4224,7 +4224,7 @@ snapshots:
       '@alloc/quick-lru': 5.3.0
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
-      postcss: 8.5.34
+      postcss: 8.5.35
       tailwindcss: 4.3.5
 
   '@types/balanced-match@4.0.4':
@@ -4518,7 +4518,7 @@ snapshots:
       '@vue/shared': 3.5.43
       estree-walker: 2.0.2
       magic-string: 0.30.21
-      postcss: 8.5.34
+      postcss: 8.5.35
       source-map-js: 1.2.1
 
   '@vue/compiler-ssr@3.5.43':
@@ -4654,13 +4654,13 @@ snapshots:
 
   array-union@2.1.0: {}
 
-  autoprefixer@10.7.1(postcss@8.5.34):
+  autoprefixer@10.7.1(postcss@8.5.35):
     dependencies:
       browserslist: 4.29.6
       caniuse-lite: 1.0.30001829
       fraction.js: 5.3.4
       picocolors: 1.1.1
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
   axobject-query@4.1.0: {}
@@ -4962,9 +4962,9 @@ snapshots:
       esutils: 2.0.3
       globals: 16.1.0
       known-css-properties: 0.37.0
-      postcss: 8.5.34
-      postcss-load-config: 3.1.4(postcss@8.5.34)
-      postcss-safe-parser: 7.0.1(postcss@8.5.34)
+      postcss: 8.5.35
+      postcss-load-config: 3.1.4(postcss@8.5.35)
+      postcss-safe-parser: 7.0.1(postcss@8.5.35)
       semver: 7.7.4
       svelte-eslint-parser: 1.13.0(svelte@5.57.0(@typescript-eslint/types@8.75.0))
     optionalDependencies:
@@ -5532,20 +5532,20 @@ snapshots:
     dependencies:
       playwright-core: 1.65.2
 
-  postcss-load-config@3.1.4(postcss@8.5.34):
+  postcss-load-config@3.1.4(postcss@8.5.35):
     dependencies:
       lilconfig: 2.1.0
       yaml: 1.10.2
     optionalDependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-safe-parser@7.0.1(postcss@8.5.34):
+  postcss-safe-parser@7.0.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-scss@4.0.9(postcss@8.5.34):
+  postcss-scss@4.0.9(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   postcss-selector-parser@7.1.0:
     dependencies:
@@ -5554,7 +5554,7 @@ snapshots:
 
   postcss-value-parser@4.2.0: {}
 
-  postcss@8.5.34:
+  postcss@8.5.35:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
@@ -5814,8 +5814,8 @@ snapshots:
       eslint-scope: 8.4.0
       eslint-visitor-keys: 4.2.1
       espree: 10.4.0
-      postcss: 8.5.34
-      postcss-scss: 4.0.9(postcss@8.5.34)
+      postcss: 8.5.35
+      postcss-scss: 4.0.9(postcss@8.5.35)
       postcss-selector-parser: 7.1.0
       semver: 7.7.4
     optionalDependencies:
@@ -5832,12 +5832,12 @@ snapshots:
       schema-dts: 1.1.5
       svelte: 5.57.0(@typescript-eslint/types@8.75.0)
 
-  svelte-preprocess@6.0.6(postcss-load-config@3.1.4(postcss@8.5.34))(postcss@8.5.34)(sass@1.108.2)(svelte@5.57.0(@typescript-eslint/types@8.75.0))(typescript@6.0.3):
+  svelte-preprocess@6.0.6(postcss-load-config@3.1.4(postcss@8.5.35))(postcss@8.5.35)(sass@1.108.2)(svelte@5.57.0(@typescript-eslint/types@8.75.0))(typescript@6.0.3):
     dependencies:
       svelte: 5.57.0(@typescript-eslint/types@8.75.0)
     optionalDependencies:
-      postcss: 8.5.34
-      postcss-load-config: 3.1.4(postcss@8.5.34)
+      postcss: 8.5.35
+      postcss-load-config: 3.1.4(postcss@8.5.35)
       sass: 1.108.2
       typescript: 6.0.3
 
@@ -6013,7 +6013,7 @@ snapshots:
   vite@5.4.21(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2):
     dependencies:
       esbuild: 0.21.5
-      postcss: 8.5.34
+      postcss: 8.5.35
       rollup: 4.63.3
     optionalDependencies:
       '@types/node': 26.6.11
@@ -6025,7 +6025,7 @@ snapshots:
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
-      postcss: 8.5.34
+      postcss: 8.5.35
       rolldown: 1.4.0
       tinyglobby: 0.2.17
     optionalDependencies:
@@ -6040,7 +6040,7 @@ snapshots:
     optionalDependencies:
       vite: 8.4.2(@types/node@26.6.11)(jiti@2.7.0)(sass@1.108.2)(yaml@2.9.1)
 
-  vitepress@1.6.4(@algolia/client-search@5.59.0)(@types/node@26.6.11)(lightningcss@1.33.0)(postcss@8.5.34)(sass@1.108.2)(search-insights@2.17.3)(typescript@6.0.3):
+  vitepress@1.6.4(@algolia/client-search@5.59.0)(@types/node@26.6.11)(lightningcss@1.33.0)(postcss@8.5.35)(sass@1.108.2)(search-insights@2.17.3)(typescript@6.0.3):
     dependencies:
       '@docsearch/css': 3.8.2
       '@docsearch/js': 3.8.2(@algolia/client-search@5.59.0)(search-insights@2.17.3)
@@ -6061,7 +6061,7 @@ snapshots:
       vite: 5.4.21(@types/node@26.6.11)(lightningcss@1.33.0)(sass@1.108.2)
       vue: 3.5.43(typescript@6.0.3)
     optionalDependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
     transitivePeerDependencies:
       - '@algolia/client-search'
       - '@types/node'
