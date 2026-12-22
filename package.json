@@ -39,7 +39,7 @@
     "svelte": "5.57.0",
     "svelte-eslint-parser": "1.13.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.75.0"
+    "typescript-eslint": "8.77.0"
   },
   "lint-staged": {
     "*.{js,cjs,mjs,ts,svelte}": [
